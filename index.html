@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BXT CALCULATOR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="calculator">
+
+    <h1>BXT</h1>
+    <p>BXT CALCULATOR</p>
+    <span class="version">VERSION 1.0.0</span>
+
+    <button id="theme-toggle">☀️ Светлая тема</button>
+
+    <div id="expression"></div>
+    <input id="display" value="0" readonly>
+
+    <section id="history">
+      <h3>ИСТОРИЯ ВЫЧИСЛЕНИЙ</h3>
+      <div id="history-list">Пока пусто</div>
+      <button id="clear-history">Очистить историю</button>
+    </section>
+
+    <div id="buttons">
+      <button data-value="±">±</button>
+      <button data-value="⌫">⌫</button>
+      <button data-value="C">C</button>
+      <button data-value="÷">÷</button>
+
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button data-value="×">×</button>
+
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button data-value="−">−</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button data-value="+">+</button>
+
+      <button data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button data-value="=">=</button>
+      <button data-value="00">00</button>
+    </div>
+
+    <footer class="bxt-footer">
+      <span>BXT</span>
+      <p>Designed for simplicity.</p>
+      <small>© 2026 BXT PROJECT</small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
