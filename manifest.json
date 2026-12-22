@@ -1,0 +1,10 @@
+{
+“name”: “BXT Calculator”,
+“short_name”: “BXT”,
+“description”: “Simple. Smart. Precise.”,
+“start_url”: “./”,
+“display”: “standalone”,
+“background_color”: “#080a0f”,
+“theme_color”: “#080a0f”,
+“orientation”: “portrait”
+}
