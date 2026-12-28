@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BXT Calculator</title>
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="BXT Calculator and Currency Converter">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BXT">
+</head>
+<body>
+  <main id="calculator">
+    <header class="app-header">
+      <div>
+        <h1>BXT</h1>
+        <p>CALCULATOR &amp; CONVERTER</p>
+        <div class="version">VERSION 2.0.0</div>
+      </div>
+      <button id="theme-toggle" class="icon-button theme-button">☀️</button>
+    </header>
+<nav class="mode-switch">
+  <button class="mode-button active" data-mode="calculator">CALCULATOR</button>
+  <button class="mode-button" data-mode="converter">CONVERTER</button>
+</nav>
+<section id="calculator-mode">
+  <div class="calculator-display">
+    <div id="expression"></div>
+    <div id="display">0</div>
+  </div>
+  <div id="buttons">
+    <button data-value="clear">AC</button>
+    <button data-value="sign">±</button>
+    <button data-value="percent">%</button>
+    <button data-value="/" class="operator-key">÷</button>
+    <button data-value="7">7</button>
+    <button data-value="8">8</button>
+    <button data-value="9">9</button>
+    <button data-value="*" class="operator-key">×</button>
+    <button data-value="4">4</button>
+    <button data-value="5">5</button>
+    <button data-value="6">6</button>
+    <button data-value="-" class="operator-key">−</button>
+    <button data-value="1">1</button>
+    <button data-value="2">2</button>
+    <button data-value="3">3</button>
+    <button data-value="+" class="operator-key">+</button>
+    <button data-value="backspace">⌫</button>
+    <button data-value="0">0</button>
+    <button data-value=".">.</button>
+    <button data-value="=" class="equals-key">=</button>
+  </div>
+  <section id="history" class="content-card">
+    <h3>CALCULATION HISTORY</h3>
+    <div id="history-list" class="item-list"></div>
+    <button id="clear-history" class="text-button">CLEAR HISTORY</button>
+  </section>
+</section>
+<section id="converter-mode" hidden>
+  <div class="converter-toolbar">
+    <button id="copy-result" class="icon-button">📋</button>
+    <button id="save-conversion" class="icon-button">💾</button>
+    <button id="save-favorite" class="icon-button">⭐</button>
+    <button id="refresh-rates" class="icon-button">↻</button>
+  </div>
+  <div class="converter-card">
+    <label for="convert-amount">AMOUNT</label>
+    <input type="number" id="convert-amount" value="1" min="0" step="any">
+    <div class="currency-row">
+      <div class="currency-field">
+        <label for="convert-from">FROM</label>
+        <select id="convert-from"></select>
+      </div>
+      <button id="swap-currencies" class="swap-button">⇅</button>
+      <div class="currency-field">
+        <label for="convert-to">TO</label>
+        <select id="convert-to"></select>
+      </div>
+    </div>
+    <div class="result-box">
+      <span>RESULT</span>
+      <strong id="convert-result">Loading...</strong>
+    </div>
+    <div id="converter-status">Waiting for rates...</div>
+  </div>
+  <section id="conversion-history" class="content-card">
+    <h3>CONVERSION HISTORY</h3>
+    <div id="conversion-history-list" class="item-list"></div>
+    <button id="clear-conversion-history" class="text-button">CLEAR HISTORY</button>
+  </section>
+  <section id="favorites" class="content-card">
+    <h3>⭐ FAVORITE PAIRS</h3>
+    <div id="favorites-list" class="item-list"></div>
+  </section>
+</section>
+<footer>
+  BXT CALCULATOR<br>
+  DESIGNED FOR SIMPLICITY<br>
+  © 2026 · VERSION 2.0.0
+</footer>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
